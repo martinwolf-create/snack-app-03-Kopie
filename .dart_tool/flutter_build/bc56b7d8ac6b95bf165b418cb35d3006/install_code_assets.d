@@ -1,0 +1,1 @@
+ /Users/vinylmachtsexywolf/app_projekte/snack\ app\ 03\ Kopie/.dart_tool/flutter_build/bc56b7d8ac6b95bf165b418cb35d3006/native_assets.json: 
